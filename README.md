@@ -22,3 +22,7 @@ My journey of learning Python, developing programming logic, and preparing for D
 - Jupyter Notebooks
 - GitHub
 
+1. **Day 1:** Introduction to Python
+2. **Day 2:** Variables and Built-in Functions
+3. **Day 3:** Operators
+4. **Day 4:** Strings
