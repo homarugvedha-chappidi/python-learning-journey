@@ -26,3 +26,4 @@ My journey of learning Python, developing programming logic, and preparing for D
 2. **Day 2:** Variables and Built-in Functions
 3. **Day 3:** Operators
 4. **Day 4:** Strings
+5. **Day 5:** Lists
