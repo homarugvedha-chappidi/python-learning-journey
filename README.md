@@ -28,4 +28,6 @@ My journey of learning Python, developing programming logic, and preparing for D
 4. **Day 4:** Strings
 5. **Day 5:** Lists
 6. **Day 6:** Tuples
+7. **Day 7:** Sets
+ 
 
