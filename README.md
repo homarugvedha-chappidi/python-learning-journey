@@ -27,3 +27,5 @@ My journey of learning Python, developing programming logic, and preparing for D
 3. **Day 3:** Operators
 4. **Day 4:** Strings
 5. **Day 5:** Lists
+6. **Day 6:** Tuples
+
