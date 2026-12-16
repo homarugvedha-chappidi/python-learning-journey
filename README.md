@@ -1,4 +1,4 @@
-# python-learning-journey
+# MY-PYTHON-LEARNING-JOURNEY
 My Python learning journey from fundamentals to DSA.
 
 
@@ -29,5 +29,5 @@ My journey of learning Python, developing programming logic, and preparing for D
 5. **Day 5:** Lists
 6. **Day 6:** Tuples
 7. **Day 7:** Sets
- 
+8. **Day 8:** Dictionaries
 
