@@ -30,4 +30,5 @@ My journey of learning Python, developing programming logic, and preparing for D
 6. **Day 6:** Tuples
 7. **Day 7:** Sets
 8. **Day 8:** Dictionaries
+9. **Day 9:** Conditionals
 
